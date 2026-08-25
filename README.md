@@ -1,3 +1,5 @@
+
+
 # rpi3gpio
 
 
@@ -8,6 +10,8 @@ This is a complete android treble architecture sample worked on Raspberry pi 3b+
 1. AIDL-CPP JNI client        (Ref: https://github.com/yang-neu/gpio_led_jni)
 1. AIDL java client activity  (Ref: https://github.com/yang-neu/gpio_led)
 1. SELinux configuration      (Ref: https://github.com/yang-neu/pie-device-rpi3)
+
+The AIDL service name is `com.example.gpio_led`.
 
 This experiment achieved:
 
